@@ -1,0 +1,14 @@
+#to run the Main app.
+uvicorn main:app --reload
+
+
+To launch the Local swagger. Open the following URL.
+http://127.0.0.1:8000/docs#/
+
+To Launch Swagger:
+uvicorn main:app --reload
+
+
+
+
+
